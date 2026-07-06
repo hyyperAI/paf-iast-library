@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #F7F5E9;
+  --color-primary-100: #EEEDEB;
+  --color-primary-200: #DDDCD9;
+  --color-primary-300: #CBCAC7;
+  --color-secondary-100: #81807F;
+  --color-secondary-200: #6F6E6C;
+  --color-secondary-300: #5D5C5A;
+  --color-status-active: #10B981;
+  --color-status-pending: #F59E0B;
+  --color-status-approved: #3B82F6;
+  --color-status-rejected: #EF4444;
+  --color-status-expired: #6B7280;
+
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: theme('colors.primary.50');
+  color: theme('colors.secondary.100');
+  font-family: theme('fontFamily.sans');
+}
+
+.slot-active {
+  background-color: theme('colors.status.active / 10%');
+  border: 2px solid theme('colors.status.active');
+  color: theme('colors.status.active');
+}
+
+.slot-pending {
+  background-color: theme('colors.status.pending / 10%');
+  border: 2px solid theme('colors.status.pending');
+  color: theme('colors.status.pending');
+}
+
+.slot-approved {
+  background-color: theme('colors.status.approved / 10%');
+  border: 2px solid theme('colors.status.approved');
+  color: theme('colors.status.approved');
+}
+
+.slot-expired {
+  background-color: #f3f4f6;
+  border: 2px solid #9ca3af;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* Screen reader only class for accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
